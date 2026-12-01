@@ -1,0 +1,7 @@
+# Title: Evidence-driven discovery in manufacturing scheduling and computational optimization
+## Keywords
+Manufacturing scheduling; evolutionary computation; computational intelligence; optimization; industrial operations; operations research.
+## TL;DR
+Find significant unresolved industrial or fundamental scientific problems, verify novelty adversarially, and develop falsifiable, feasible computational research proposals.
+## Abstract
+Explore manufacturing decision problems across static and dynamic systems, resource allocation, sequencing, control and related optimization domains. Investigate documented operational problems independently of published scientific limitations. Prioritize specific mechanisms and consequences, supported by traceable evidence, before proposing a method. Candidate contributions can involve formulation, theory, algorithms, adaptive control, empirical reliability or fundamental understanding. Seek closely related work using alternative terminology and citation tracing, and distinguish abstract-only evidence from verified full text. Reject artificial constraint combinations, redundant algorithm hybrids and untestable industrial claims. Require a precise research question, falsifiable hypothesis, nearest-work comparison, credible data pathway, computationally feasible validation and limitations. Small rigorous projects are preferred where feasible. Do not invent results. The target is a technically defensible proposal, not a guarantee of publication.

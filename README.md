@@ -1,47 +1,25 @@
-# Industrial-Scientific-Discovery-Framework
+# Industrial Scientific Discovery Framework (ISDF v1.0)
 
-**What if AI could help us discover problems worth solving, rather than simply generate more research papers?**
+This is an Astra-first companion adaptation of the supplied AI Scientist-v2 ideation design, not a replacement LLM backend. The original repository remains unchanged. No API key, paid LLM call, GPU or Python dependency is needed to use the prompt-based workflow. ChatGPT Work usage and source access remain subject to the user's account and tools. The framework does not autonomously execute research from your local computer.
 
-In manufacturing scheduling, operations research and computational intelligence, one of the most challenging aspects of scientific research is not necessarily developing a new algorithm — it is identifying a problem that genuinely deserves to be solved.
+## Start with Astra (recommended)
+1. Create a ChatGPT project/workspace for Industrial Scientific Discovery. Put `ASTRA_PROJECT_INSTRUCTIONS.md` into its instructions (or attach the file and explicitly direct Astra to follow it). Add `research_scope.md` and your prior topic archive, if available.
+2. Open Work mode, if available to you, and paste `START_PROMPT.txt`.
+3. Ask for the Stage 6 output files using the included blank templates. Verify evidence and select a topic only if it passes all hard gates. Keep run-specific files separate; archive rejected candidates too.
+4. Use `CHALLENGE TOPIC C01`, `REFINE TOPIC C01` or `APPROVE TOPIC C01` only when appropriate. The framework stops at Gate 1. A second approval is required for experimental execution.
 
-Are we solving real industrial challenges, or are we increasingly optimizing problems that are convenient to formulate and publish?
+## Optional use with the original AI Scientist-v2 repository
+`research_scope.md` is a compatible workshop-description input following the Title/Keywords/TL;DR/Abstract structure in the original README. Copy it into `ai_scientist/ideas/` if you choose to run the upstream script. The original API-based script still requires a supported model API account and may incur charges. It does not enforce the new hard gates or industrial search by itself; do not treat its output as a completed ISDF assessment. No original code was modified or run. Its supplied December 2025 licence requires prominent AI Scientist disclosure in applicable generated/disseminated research manuscripts or reports. A copy is included for reference. Cite Yamada et al., *The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic Tree Search*, arXiv:2504.08066 (2025), when using it in research.
 
-Inspired by Sakana AI's AI Scientist-v2, I have been developing a domain-specific research framework:
+## Offline validation helper
+Requires Python 3.9+ standard library only. From this directory:
 
-**Industrial Scientific Discovery Framework (ISDF v1.0): From Industrial Challenges to Scientific Discovery.**
+    python validate_register.py candidate_register.json evidence.csv
+    python validate_register.py --self-test
 
-The framework is designed around four research domains:
+The helper checks references to registered evidence IDs, explicit gate states, ratings and weighted scores; it does not authenticate evidence or determine novelty. Blank templates contain no research findings. Replace them with outputs from the actual investigation before assessing candidates.
 
-▪ Manufacturing Scheduling
-▪ Evolutionary Computation
-▪ Computational Intelligence
-▪ Optimization
-
-Its primary objective is to bridge the gap between industrial challenges and scientific research through AI-assisted, evidence-driven investigation.
-
-The proposed methodology integrates:
-
-🔹 Industrial problem discovery
-🔹 Scientific literature investigation
-🔹 Adversarial novelty verification
-🔹 Multi-criteria research topic evaluation
-🔹 Mathematical modelling
-🔹 Computational implementation in MATLAB or Python
-🔹 Rigorous experimental validation
-🔹 Human scientific oversight
-
-Unlike conventional AI-assisted research workflows, the emphasis is on problem significance, scientific novelty, industrial relevance and reproducibility before algorithm development.
-
-The initial topic-discovery framework is now available as a prototype, with subsequent computational research modules planned for development and validation.
-
-As a PhD researcher at the University of Glasgow, I am particularly interested in exploring how AI-assisted scientific discovery can contribute to meaningful advances in intelligent manufacturing and industrial optimization.
-
-I would welcome critical feedback, suggestions and potential collaborations from researchers, academics and industrial practitioners.
-
-**An open question to the research community:**
-
-Should future AI-assisted research systems prioritize discovering unresolved scientific gaps, identifying real industrial challenges, or systematically integrating both?
-
-Ultimately, the value of scientific research should not be measured solely by the number of publications produced, but also by the significance of the problems addressed.
-
-#ManufacturingScheduling #OperationsResearch #EvolutionaryComputation #ComputationalIntelligence #Optimization #IntelligentManufacturing #AIScientist #ScientificDiscovery
+## Key changes from upstream
+- Original: workshop description, previous ideas, iterative reflection, Semantic Scholar search and a structured FinalizeIdea output. Adaptation: dual-stream evidence before ideation, industrial significance, adversarial nearest-work review, weighted triage, validation and human gate.
+- Original API execution remains separate; Astra receives project instructions directly. No attempt is made to turn a ChatGPT subscription into a local API key.
+- The current pack covers research discovery and handoff only. Mathematical modelling, implementation and manuscript generation are subsequent stages.

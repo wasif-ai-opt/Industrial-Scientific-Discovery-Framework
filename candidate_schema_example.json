@@ -1,0 +1,14 @@
+{
+  "id": "C01",
+  "title": "REPLACE WITH EVIDENCE-BACKED TITLE",
+  "evidence_ids": [],
+  "stream": "industry/science/combined",
+  "gap": "",
+  "hypothesis": "",
+  "validation_path": "",
+  "closest_work": [],
+  "limitations": [],
+  "rating_rationale": {},
+  "ratings": {"significance": 0, "novelty": 0, "impact": 0, "methodology": 0, "validation": 0, "compute": 0, "development": 0},
+  "gates": {"significance": "unknown", "novelty_review": "unknown", "validation_path": "unknown", "overlap": "unknown", "limitations": "unknown"}
+}

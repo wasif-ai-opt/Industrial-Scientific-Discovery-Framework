@@ -1,0 +1,5 @@
+START NEW RESEARCH
+
+Apply the Industrial Scientific Discovery Framework project instructions. My interests are Manufacturing Scheduling; Evolutionary Computation; Computational Intelligence; Optimization.
+
+Execute both evidence-discovery streams from scratch. Focus on genuinely unresolved, consequential problems, not generic algorithm combinations. Investigate current and foundational scientific literature, documented industrial challenges, and relevant preprints; search adversarially for prior solutions. Rank only defensible and feasible candidates. Generate the evidence register, search log, candidate register and Gate 1 report. Use available free sources and existing ChatGPT capabilities only. If evidence is insufficient, report it and do not force a winner. Stop at Gate 1.
